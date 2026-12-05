@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #fff5fa;
+  color: #3d2c3e;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container,
+.card {
+  background-color: #ffffff;
+  border: 1px solid #f5c9e8;
+  border-radius: 10px;
+  padding: 20px 24px;
+  width: 100%;
+  max-width: 640px;
+}
+
+h1,
+h2,
+h3 {
+  color: #5c3a58;
+  margin-bottom: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #5c3a58;
+}
+
+input[type="number"],
+input[type="text"] {
+  width: 100%;
+  padding: 8px 12px;
+  background-color: #fcf8ff;
+  border: 1px solid #e896d5;
+  border-radius: 6px;
+  color: #3d2c3e;
+  font-size: 14px;
+  outline: none;
+}
+
+input[type="number"]:focus,
+input[type="text"]:focus {
+  border-color: #c96bb3;
+  background-color: #ffffff;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+button {
+  background-color: #f5c9e8;
+  color: #3d2c3e;
+  border: 1px solid #e896d5;
+  border-radius: 6px;
+  padding: 9px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+button:hover {
+  background-color: #e896d5;
+  color: #ffffff;
+}
+
+button:active {
+  background-color: #d67ec2;
+}
+
+button.secondary {
+  background-color: #fcf8ff;
+  border-color: #d8c2e8;
+}
+
+button.secondary:hover {
+  background-color: #efe5f7;
+  color: #3d2c3e;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border: 1px solid #f5c9e8;
+  margin-top: 10px;
+}
+
+th,
+td {
+  padding: 8px 12px;
+  text-align: center;
+  border: 1px solid #f5c9e8;
+  font-size: 14px;
+}
+
+th {
+  background-color: #f5c9e8;
+  color: #3d2c3e;
+  font-weight: 600;
+}
+
+tr:nth-child(even) td {
+  background-color: #fff9fc;
+}
+
+canvas {
+  background-color: #ffffff;
+  border: 1px solid #f5c9e8;
+  border-radius: 8px;
+  margin-top: 10px;
+  max-width: 100%;
+}
+
+.status {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #6e526b;
+  text-align: center;
+}
